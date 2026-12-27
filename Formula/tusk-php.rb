@@ -6,23 +6,23 @@ class TuskPhp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Tusk-PHP/lsp/releases/download/0.25.0/tusk-php-darwin-arm64"
-      sha256 "bd0f0ec74bc52a142aeb7e476c3d8726783e31b2c1ebbd5651e850eb11005899"
+      url "https://github.com/Tusk-PHP/lsp/releases/download/1.0.0/tusk-php-darwin-arm64"
+      sha256 "298568917b34e057cdd763f5e24f3950c6a7f09464078dfc2c9d633b015ba433"
     end
     on_intel do
-      url "https://github.com/Tusk-PHP/lsp/releases/download/0.25.0/tusk-php-darwin-amd64"
-      sha256 "c0c9d3a0126b8cb94f06b9a62fa11b6e7a8d82e9ae7a7789853e82df325654b4"
+      url "https://github.com/Tusk-PHP/lsp/releases/download/1.0.0/tusk-php-darwin-amd64"
+      sha256 "b09e9dd52de8dc35e06d57df1a05b8f9e945d497d68048ad41d41cd8ee1d3cb1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Tusk-PHP/lsp/releases/download/0.25.0/tusk-php-linux-arm64"
-      sha256 "1db3e7a376b8fa0dcc6443240897f6e7dfc6d9b64252e4beb4cbe88bde6b79ea"
+      url "https://github.com/Tusk-PHP/lsp/releases/download/1.0.0/tusk-php-linux-arm64"
+      sha256 "1222583a29d018bd8f8ccb46d6027e887486aee19d301149520a45148156a845"
     end
     on_intel do
-      url "https://github.com/Tusk-PHP/lsp/releases/download/0.25.0/tusk-php-linux-amd64"
-      sha256 "f21003dc764e9e90746780b57a7164765b512ace9a79ffa9e34cf77f1bb08aa6"
+      url "https://github.com/Tusk-PHP/lsp/releases/download/1.0.0/tusk-php-linux-amd64"
+      sha256 "f28ab5039f503f7f13962f33733a7da04e9d77d721155855eb956fc90eb4edd0"
     end
   end
 
